@@ -1,6 +1,6 @@
 {
   "name": "Album of the Week",
-  "short_name": "Album Week",
+  "short_name": "AotW",
   "description": "One new album to listen to each week, matched to your taste.",
   "id": "./",
   "start_url": "./",
