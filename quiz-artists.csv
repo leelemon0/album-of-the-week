@@ -1,0 +1,302 @@
+﻿Include,Artist,Known for,Group,Group key,Albums in catalogue
+Y,The Beatles,Abbey Road,Rock,rock,12
+Y,The Rolling Stones,Sticky Fingers,Rock,rock,17
+Y,Led Zeppelin,Led Zeppelin IV,Rock,rock,6
+Y,Pink Floyd,The Dark Side of the Moon,Rock,rock,9
+Y,Queen,A Night at the Opera,Rock,rock,5
+Y,David Bowie,The Rise and Fall of Ziggy Stardust and the Spiders from Mars,Rock,rock,14
+Y,Fleetwood Mac,Rumours,Rock,rock,5
+Y,The Who,Who's Next,Rock,rock,7
+Y,Bruce Springsteen,Born to Run,Rock,rock,16
+Y,U2,The Joshua Tree,Rock,rock,10
+Y,Oasis,(What's the Story) Morning Glory?,Rock,rock,3
+Y,Nirvana,Nevermind,Rock,rock,4
+Reserve,Pearl Jam,Ten,Rock,rock,6
+Y,Foo Fighters,The Colour and the Shape,Rock,rock,5
+Y,Red Hot Chili Peppers,Californication,Rock,rock,3
+Y,The Doors,The Doors,Rock,rock,6
+Y,The Jimi Hendrix Experience,Are You Experienced,Rock,rock,4
+Y,Eagles,Hotel California,Rock,rock,3
+Y,Dire Straits,Brothers in Arms,Rock,rock,3
+Reserve,Bon Jovi,Slippery When Wet,Rock,rock,1
+Reserve,The Kinks,Something Else by The Kinks,Rock,rock,6
+Reserve,Creedence Clearwater Revival,Cosmo's Factory,Rock,rock,4
+Reserve,Neil Young,Harvest,Rock,rock,16
+Reserve,Tom Petty and the Heartbreakers,Damn the Torpedoes,Rock,rock,4
+Y,Coldplay,A Rush of Blood to the Head,Rock,rock,5
+Y,Muse,Absolution,Rock,rock,5
+Y,Kings of Leon,Only by the Night,Rock,rock,5
+Y,The Police,Synchronicity,Rock,rock,5
+Reserve,Supertramp,Breakfast in America,Rock,rock,2
+Reserve,Thin Lizzy,Jailbreak,Rock,rock,2
+Reserve,Queens of the Stone Age,Songs for the Deaf,Rock,rock,5
+Reserve,The Black Keys,Brothers,Rock,rock,7
+Y,Elvis Presley,Elvis Presley,Rock,rock,7
+Reserve,Jeff Buckley,Grace,Rock,rock,2
+Y,Radiohead,OK Computer,Indie / Alternative,indie,8
+Y,Arctic Monkeys,"Whatever People Say I Am, That's What I'm Not",Indie / Alternative,indie,6
+Y,The Smiths,The Queen Is Dead,Indie / Alternative,indie,5
+Y,Blur,Parklife,Indie / Alternative,indie,7
+Y,Pulp,Different Class,Indie / Alternative,indie,4
+Y,The Stone Roses,The Stone Roses,Indie / Alternative,indie,1
+Y,R.E.M.,Automatic for the People,Indie / Alternative,indie,12
+Y,The Cure,Disintegration,Indie / Alternative,indie,8
+Y,The Strokes,Is This It,Indie / Alternative,indie,5
+Y,The Killers,Hot Fuss,Indie / Alternative,indie,1
+Y,The White Stripes,Elephant,Indie / Alternative,indie,6
+Y,Arcade Fire,Funeral,Indie / Alternative,indie,5
+Y,Florence + the Machine,Lungs,Indie / Alternative,indie,4
+Y,Tame Impala,Currents,Indie / Alternative,indie,3
+Y,The xx,xx,Indie / Alternative,indie,3
+Reserve,Vampire Weekend,Vampire Weekend,Indie / Alternative,indie,5
+Reserve,The National,High Violet,Indie / Alternative,indie,6
+Reserve,Pixies,Doolittle,Indie / Alternative,indie,5
+Reserve,The Smashing Pumpkins,Mellon Collie and the Infinite Sadness,Indie / Alternative,indie,4
+Reserve,Franz Ferdinand,Franz Ferdinand,Indie / Alternative,indie,3
+Y,The Verve,Urban Hymns,Indie / Alternative,indie,2
+Y,Gorillaz,Demon Days,Indie / Alternative,indie,4
+Y,Beck,Odelay,Indie / Alternative,indie,8
+Reserve,Elbow,The Seldom Seen Kid,Indie / Alternative,indie,5
+Reserve,Snow Patrol,Final Straw,Indie / Alternative,indie,0
+Y,The 1975,A Brief Inquiry into Online Relationships,Indie / Alternative,indie,2
+Y,The Cranberries,"Everybody Else Is Doing It, So Why Can't We?",Indie / Alternative,indie,1
+Reserve,Fontaines D.C.,Skinty Fia,Indie / Alternative,indie,1
+Y,The Clash,London Calling,Punk / New wave,punk,5
+Y,Sex Pistols,"Never Mind the Bollocks, Here's the Sex Pistols",Punk / New wave,punk,2
+Y,Ramones,Ramones,Punk / New wave,punk,5
+Y,Green Day,American Idiot,Punk / New wave,punk,2
+Y,Blondie,Parallel Lines,Punk / New wave,punk,4
+Reserve,Joy Division,Unknown Pleasures,Punk / New wave,punk,2
+Y,Talking Heads,Remain in Light,Punk / New wave,punk,7
+Reserve,The Jam,All Mod Cons,Punk / New wave,punk,4
+Y,Blink-182,Enema of the State,Punk / New wave,punk,1
+Y,Paramore,Riot!,Punk / New wave,punk,2
+Y,My Chemical Romance,The Black Parade,Punk / New wave,punk,2
+Reserve,Elvis Costello,My Aim Is True,Punk / New wave,punk,11
+Reserve,The Undertones,The Undertones,Punk / New wave,punk,1
+Y,Black Sabbath,Paranoid,Metal / Hard rock,metal,7
+Y,Iron Maiden,The Number of the Beast,Metal / Hard rock,metal,4
+Y,Metallica,Master of Puppets,Metal / Hard rock,metal,6
+Y,AC/DC,Back in Black,Metal / Hard rock,metal,6
+Y,Guns N' Roses,Appetite for Destruction,Metal / Hard rock,metal,3
+Y,Slipknot,Iowa,Metal / Hard rock,metal,2
+Y,System of a Down,Toxicity,Metal / Hard rock,metal,2
+Y,Linkin Park,Hybrid Theory,Metal / Hard rock,metal,0
+Y,Rage Against the Machine,Rage Against the Machine,Metal / Hard rock,metal,3
+Reserve,Motörhead,Ace of Spades,Metal / Hard rock,metal,3
+Reserve,Judas Priest,British Steel,Metal / Hard rock,metal,4
+Reserve,Deftones,White Pony,Metal / Hard rock,metal,5
+Reserve,Rammstein,Mutter,Metal / Hard rock,metal,1
+Reserve,Korn,Korn,Metal / Hard rock,metal,2
+Y,Def Leppard,Hysteria,Metal / Hard rock,metal,2
+Y,Michael Jackson,Thriller,Pop,pop,4
+Y,Madonna,Like a Prayer,Pop,pop,7
+Y,Taylor Swift,1989,Pop,pop,6
+Y,Adele,21,Pop,pop,2
+Y,Lady Gaga,The Fame,Pop,pop,3
+Y,Billie Eilish,"When We All Fall Asleep, Where Do We Go?",Pop,pop,2
+Y,Ed Sheeran,÷ (Divide),Pop,pop,1
+Y,Harry Styles,Fine Line,Pop,pop,1
+Y,Dua Lipa,Future Nostalgia,Pop,pop,0
+Y,Ariana Grande,"Thank U, Next",Pop,pop,3
+Y,Kylie Minogue,Fever,Pop,pop,1
+Y,Britney Spears,...Baby One More Time,Pop,pop,1
+Y,ABBA,Arrival,Pop,pop,1
+Y,Elton John,Goodbye Yellow Brick Road,Pop,pop,6
+Y,George Michael,Faith,Pop,pop,2
+Y,Kate Bush,Hounds of Love,Pop,pop,6
+Reserve,Lorde,Melodrama,Pop,pop,2
+Reserve,Justin Timberlake,Justified,Pop,pop,3
+Y,Bruno Mars,24K Magic,Pop,pop,0
+Reserve,Phil Collins,No Jacket Required,Pop,pop,1
+Y,Lana Del Rey,Born to Die,Pop,pop,6
+Y,Robbie Williams,Life thru a Lens,Pop,pop,0
+Y,Spice Girls,Spice,Pop,pop,1
+Reserve,Duran Duran,Rio,Pop,pop,1
+Y,Tears for Fears,Songs from the Big Chair,Pop,pop,1
+Reserve,Eurythmics,Sweet Dreams (Are Made of This),Pop,pop,3
+Y,Olivia Rodrigo,Sour,Pop,pop,1
+Y,Sabrina Carpenter,Short n' Sweet,Pop,pop,0
+Reserve,Charli XCX,Brat,Pop,pop,7
+Reserve,Katy Perry,Teenage Dream,Pop,pop,0
+Reserve,Lily Allen,"Alright, Still",Pop,pop,1
+Reserve,Sam Smith,In the Lonely Hour,Pop,pop,1
+Reserve,Chappell Roan,The Rise and Fall of a Midwest Princess,Pop,pop,0
+Reserve,Lewis Capaldi,Divinely Uninspired to a Hellish Extent,Pop,pop,0
+Y,Daft Punk,Discovery,Electronic / Dance,electronic,3
+Y,The Chemical Brothers,Dig Your Own Hole,Electronic / Dance,electronic,5
+Y,The Prodigy,The Fat of the Land,Electronic / Dance,electronic,2
+Y,Massive Attack,Mezzanine,Electronic / Dance,electronic,4
+Y,Portishead,Dummy,Electronic / Dance,electronic,3
+Y,Depeche Mode,Violator,Electronic / Dance,electronic,4
+Y,New Order,"Power, Corruption & Lies",Electronic / Dance,electronic,6
+Y,Pet Shop Boys,Actually,Electronic / Dance,electronic,6
+Reserve,Kraftwerk,Trans-Europe Express,Electronic / Dance,electronic,6
+Y,Moby,Play,Electronic / Dance,electronic,2
+Y,Calvin Harris,18 Months,Electronic / Dance,electronic,0
+Reserve,Aphex Twin,Selected Ambient Works 85–92,Electronic / Dance,electronic,8
+Y,Fatboy Slim,"You've Come a Long Way, Baby",Electronic / Dance,electronic,1
+Reserve,Underworld,Dubnobasswithmyheadman,Electronic / Dance,electronic,5
+Reserve,Disclosure,Settle,Electronic / Dance,electronic,1
+Reserve,Jamie xx,In Colour,Electronic / Dance,electronic,2
+Y,Avicii,True,Electronic / Dance,electronic,0
+Reserve,The Human League,Dare,Electronic / Dance,electronic,1
+Y,Brian Eno,Ambient 1: Music for Airports,Ambient,ambient,4
+Y,Enya,Watermark,Ambient,ambient,1
+Reserve,Sigur Rós,Ágætis byrjun,Ambient,ambient,6
+Y,Eminem,The Marshall Mathers LP,Hip hop,hiphop,5
+Y,Kendrick Lamar,To Pimp a Butterfly,Hip hop,hiphop,6
+Y,Kanye West,My Beautiful Dark Twisted Fantasy,Hip hop,hiphop,9
+Y,Jay-Z,The Blueprint,Hip hop,hiphop,5
+Y,Drake,Take Care,Hip hop,hiphop,7
+Y,2Pac,All Eyez on Me,Hip hop,hiphop,2
+Y,The Notorious B.I.G.,Ready to Die,Hip hop,hiphop,2
+Reserve,Nas,Illmatic,Hip hop,hiphop,4
+Y,Dr. Dre,2001,Hip hop,hiphop,3
+Y,Snoop Dogg,Doggystyle,Hip hop,hiphop,0
+Y,OutKast,Speakerboxxx/The Love Below,Hip hop,hiphop,5
+Y,Beastie Boys,Licensed to Ill,Hip hop,hiphop,6
+Reserve,Run-DMC,Raising Hell,Hip hop,hiphop,0
+Reserve,Public Enemy,It Takes a Nation of Millions to Hold Us Back,Hip hop,hiphop,4
+Reserve,Wu-Tang Clan,Enter the Wu-Tang (36 Chambers),Hip hop,hiphop,2
+Y,Missy Elliott,Supa Dupa Fly,Hip hop,hiphop,2
+Y,Travis Scott,Astroworld,Hip hop,hiphop,3
+Reserve,"Tyler, The Creator",Igor,Hip hop,hiphop,6
+Y,Stormzy,Gang Signs & Prayer,Hip hop,hiphop,2
+Reserve,Dave,Psychodrama,Hip hop,hiphop,2
+Reserve,Skepta,Konnichiwa,Hip hop,hiphop,2
+Y,The Streets,Original Pirate Material,Hip hop,hiphop,2
+Reserve,A Tribe Called Quest,The Low End Theory,Hip hop,hiphop,4
+Y,50 Cent,Get Rich or Die Tryin',Hip hop,hiphop,1
+Reserve,Lil Wayne,Tha Carter III,Hip hop,hiphop,3
+Reserve,J. Cole,2014 Forest Hills Drive,Hip hop,hiphop,2
+Y,Post Malone,Beerbongs & Bentleys,Hip hop,hiphop,1
+Y,Marvin Gaye,What's Going On,R&B / Soul,rnb,5
+Y,Stevie Wonder,Songs in the Key of Life,R&B / Soul,rnb,7
+Y,Aretha Franklin,I Never Loved a Man the Way I Love You,R&B / Soul,rnb,7
+Y,Whitney Houston,Whitney Houston,R&B / Soul,rnb,1
+Y,Beyoncé,Lemonade,R&B / Soul,rnb,5
+Y,Amy Winehouse,Back to Black,R&B / Soul,rnb,1
+Y,Lauryn Hill,The Miseducation of Lauryn Hill,R&B / Soul,rnb,1
+Y,Rihanna,Anti,R&B / Soul,rnb,1
+Y,The Weeknd,After Hours,R&B / Soul,rnb,4
+Y,Frank Ocean,Blonde,R&B / Soul,rnb,4
+Y,SZA,Ctrl,R&B / Soul,rnb,1
+Y,Alicia Keys,Songs in A Minor,R&B / Soul,rnb,1
+Reserve,Usher,Confessions,R&B / Soul,rnb,1
+Y,Mariah Carey,Music Box,R&B / Soul,rnb,1
+Y,Sade,Diamond Life,R&B / Soul,rnb,3
+Y,Ray Charles,Modern Sounds in Country and Western Music,R&B / Soul,rnb,5
+Reserve,Otis Redding,Otis Blue,R&B / Soul,rnb,5
+Reserve,Al Green,Let's Stay Together,R&B / Soul,rnb,4
+Reserve,Erykah Badu,Baduizm,R&B / Soul,rnb,4
+Reserve,D'Angelo,Voodoo,R&B / Soul,rnb,3
+Reserve,Destiny's Child,The Writing's on the Wall,R&B / Soul,rnb,1
+Reserve,TLC,CrazySexyCool,R&B / Soul,rnb,1
+Y,Bill Withers,Just As I Am,R&B / Soul,rnb,2
+Reserve,Sam Cooke,Ain't That Good News,R&B / Soul,rnb,2
+Reserve,Aaliyah,One in a Million,R&B / Soul,rnb,1
+Y,Janet Jackson,Rhythm Nation 1814,R&B / Soul,rnb,5
+Reserve,Michael Kiwanuka,Love & Hate,R&B / Soul,rnb,3
+Y,Tina Turner,Private Dancer,R&B / Soul,rnb,2
+Y,Diana Ross,Diana,R&B / Soul,rnb,1
+Y,Nina Simone,I Put a Spell on You,R&B / Soul,rnb,2
+Y,James Brown,Live at the Apollo,Funk / Disco,funk,4
+Y,Prince,Purple Rain,Funk / Disco,funk,9
+Y,"Earth, Wind & Fire",I Am,Funk / Disco,funk,2
+Reserve,Chic,C'est Chic,Funk / Disco,funk,2
+Y,Bee Gees,Saturday Night Fever (soundtrack),Funk / Disco,funk,1
+Y,Donna Summer,Bad Girls,Funk / Disco,funk,1
+Reserve,Sly & the Family Stone,Stand!,Funk / Disco,funk,4
+Reserve,Parliament,Mothership Connection,Funk / Disco,funk,3
+Y,Jamiroquai,Travelling Without Moving,Funk / Disco,funk,0
+Y,Miles Davis,Kind of Blue,Jazz,jazz,21
+Y,John Coltrane,A Love Supreme,Jazz,jazz,17
+Y,Louis Armstrong,What a Wonderful World,Jazz,jazz,3
+Y,Ella Fitzgerald,Ella Fitzgerald Sings the Cole Porter Song Book,Jazz,jazz,7
+Reserve,Billie Holiday,Lady in Satin,Jazz,jazz,3
+Y,The Dave Brubeck Quartet,Time Out,Jazz,jazz,1
+Y,Frank Sinatra,In the Wee Small Hours,Jazz,jazz,9
+Y,Norah Jones,Come Away with Me,Jazz,jazz,1
+Reserve,Herbie Hancock,Head Hunters,Jazz,jazz,6
+Reserve,Duke Ellington,Ellington at Newport,Jazz,jazz,7
+Reserve,Chet Baker,Chet Baker Sings,Jazz,jazz,1
+Y,Michael Bublé,It's Time,Jazz,jazz,0
+Y,B.B. King,Live at the Regal,Blues,blues,3
+Y,Muddy Waters,At Newport 1960,Blues,blues,3
+Reserve,John Lee Hooker,The Healer,Blues,blues,1
+Reserve,Robert Johnson,King of the Delta Blues Singers,Blues,blues,1
+Y,Eric Clapton,Slowhand,Blues,blues,3
+Reserve,Stevie Ray Vaughan,Texas Flood,Blues,blues,1
+Y,Etta James,At Last!,Blues,blues,2
+Reserve,Gary Moore,Still Got the Blues,Blues,blues,0
+Y,Rory Gallagher,Irish Tour '74,Blues,blues,2
+Y,Bob Dylan,Highway 61 Revisited,Folk / Singer-songwriter,folk,20
+Y,Joni Mitchell,Blue,Folk / Singer-songwriter,folk,7
+Y,Simon & Garfunkel,Bridge over Troubled Water,Folk / Singer-songwriter,folk,5
+Y,Leonard Cohen,Songs of Leonard Cohen,Folk / Singer-songwriter,folk,8
+Reserve,Nick Drake,Pink Moon,Folk / Singer-songwriter,folk,3
+Y,Cat Stevens,Tea for the Tillerman,Folk / Singer-songwriter,folk,2
+Y,Carole King,Tapestry,Folk / Singer-songwriter,folk,1
+Reserve,James Taylor,Sweet Baby James,Folk / Singer-songwriter,folk,1
+Y,Van Morrison,Astral Weeks,Folk / Singer-songwriter,folk,12
+Y,Tracy Chapman,Tracy Chapman,Folk / Singer-songwriter,folk,1
+Y,Bon Iver,"For Emma, Forever Ago",Folk / Singer-songwriter,folk,4
+Y,Mumford & Sons,Sigh No More,Folk / Singer-songwriter,folk,2
+Y,Fleet Foxes,Fleet Foxes,Folk / Singer-songwriter,folk,3
+Y,Hozier,Hozier,Folk / Singer-songwriter,folk,1
+Reserve,Damien Rice,O,Folk / Singer-songwriter,folk,2
+Y,Phoebe Bridgers,Punisher,Folk / Singer-songwriter,folk,3
+Y,Paul Simon,Graceland,Folk / Singer-songwriter,folk,7
+Reserve,Sufjan Stevens,Carrie & Lowell,Folk / Singer-songwriter,folk,6
+Reserve,"Crosby, Stills, Nash & Young",Déjà Vu,Folk / Singer-songwriter,folk,2
+Reserve,Ben Howard,Every Kingdom,Folk / Singer-songwriter,folk,0
+Y,Johnny Cash,At Folsom Prison,Country,country,6
+Y,Dolly Parton,Jolene,Country,country,2
+Y,Willie Nelson,Red Headed Stranger,Country,country,3
+Y,Shania Twain,Come On Over,Country,country,1
+Y,Kacey Musgraves,Golden Hour,Country,country,3
+Y,Chris Stapleton,Traveller,Country,country,1
+Y,Garth Brooks,No Fences,Country,country,1
+Reserve,Emmylou Harris,Wrecking Ball,Country,country,4
+Y,The Chicks,Fly,Country,country,0
+Reserve,Patsy Cline,Showcase,Country,country,0
+Reserve,Glen Campbell,Wichita Lineman,Country,country,0
+Reserve,Zach Bryan,American Heartbreak,Country,country,0
+Y,The Pogues,Rum Sodomy & the Lash,Irish / Celtic,celtic,3
+Y,The Dubliners,A Drop of the Hard Stuff,Irish / Celtic,celtic,0
+Y,Sinéad O'Connor,I Do Not Want What I Haven't Got,Irish / Celtic,celtic,2
+Y,Christy Moore,Ride On,Irish / Celtic,celtic,1
+Reserve,Clannad,Magical Ring,Irish / Celtic,celtic,0
+Reserve,The Chieftains,The Long Black Veil,Irish / Celtic,celtic,2
+Y,Ludovico Einaudi,Divenire,Classical / Film score,classical,0
+Y,Ennio Morricone,"The Good, the Bad and the Ugly",Classical / Film score,classical,2
+Y,John Williams,Star Wars,Classical / Film score,classical,1
+Y,Hans Zimmer,Inception,Classical / Film score,classical,0
+Reserve,Max Richter,The Blue Notebooks,Classical / Film score,classical,2
+Reserve,Philip Glass,Glassworks,Classical / Film score,classical,2
+Reserve,Vangelis,Blade Runner,Classical / Film score,classical,0
+Reserve,Andrea Bocelli,Romanza,Classical / Film score,classical,0
+Y,Bob Marley and The Wailers,Exodus,Reggae / Ska,reggae,9
+Y,UB40,Labour of Love,Reggae / Ska,reggae,1
+Reserve,Peter Tosh,Legalize It,Reggae / Ska,reggae,2
+Y,Jimmy Cliff,The Harder They Come,Reggae / Ska,reggae,0
+Reserve,Toots & the Maytals,Funky Kingston,Reggae / Ska,reggae,2
+Y,The Specials,The Specials,Reggae / Ska,reggae,3
+Y,Madness,One Step Beyond...,Reggae / Ska,reggae,1
+Y,Sean Paul,Dutty Rock,Reggae / Ska,reggae,0
+Reserve,Shaggy,Hot Shot,Reggae / Ska,reggae,0
+Y,Santana,Abraxas,Latin,latin,3
+Y,Buena Vista Social Club,Buena Vista Social Club,Latin,latin,1
+Y,Shakira,Laundry Service,Latin,latin,0
+Y,Bad Bunny,Un Verano Sin Ti,Latin,latin,3
+Reserve,Stan Getz & João Gilberto,Getz/Gilberto,Latin,latin,2
+Y,Rosalía,Motomami,Latin,latin,4
+Reserve,Ricky Martin,Ricky Martin,Latin,latin,0
+Reserve,Gipsy Kings,Gipsy Kings,Latin,latin,0
+Y,Fela Kuti,Zombie,African / World,world,1
+Y,Ladysmith Black Mambazo,Shaka Zulu,African / World,world,1
+Y,Burna Boy,African Giant,African / World,world,1
+Y,Wizkid,Made in Lagos,African / World,world,0
+Reserve,Ali Farka Touré,Talking Timbuktu (with Ry Cooder),African / World,world,5
+Reserve,Amadou & Mariam,Dimanche à Bamako,African / World,world,1

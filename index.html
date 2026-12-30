@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Album of the Week</title>
+<meta name="description" content="One new album a week, matched to your taste. Rate it, review it, build your all-time ranking.">
+<meta name="theme-color" content="#f3f1ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d121c" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Album/Week">
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div>
+    <h1>Album of the Week</h1>
+    <p id="momentum" aria-live="polite"></p>
+  </div>
+  <button type="button" class="iconbtn" id="gearBtn" aria-label="Settings" aria-pressed="false" title="Settings">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M19.4 13a7.6 7.6 0 0 0 0-2l2-1.6-2-3.4-2.4 1a7.4 7.4 0 0 0-1.7-1L15 3.5h-4l-.4 2.5a7.4 7.4 0 0 0-1.7 1l-2.4-1-2 3.4L6.6 11a7.6 7.6 0 0 0 0 2l-2 1.6 2 3.4 2.4-1c.5.4 1.1.7 1.7 1l.4 2.5h4l.4-2.5c.6-.3 1.2-.6 1.7-1l2.4 1 2-3.4-2.1-1.6ZM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Z" transform="translate(-1 0)"/></svg>
+  </button>
+</header>
+
+<nav class="tabs" role="tablist">
+  <button type="button" role="tab" data-tab="week" aria-selected="true">This week</button>
+  <button type="button" role="tab" data-tab="albums" aria-selected="false">My albums</button>
+  <button type="button" role="tab" data-tab="taste" aria-selected="false">My taste</button>
+</nav>
+
+<main>
+<section id="tab-week" class="section">
+  <div id="weekTop"></div>
+  <div class="card" id="pickCard"><div class="loading"><span class="spin"></span>Loading the catalogue…</div></div>
+  <div class="card hidden" id="rateCard"></div>
+  <div id="afterArea"></div>
+  <div id="spinArea"></div>
+</section>
+
+<section id="tab-albums" class="section hidden"><div id="albumsArea"></div></section>
+
+<section id="tab-taste" class="section hidden">
+  <div class="card"><h2>Your starting point</h2><div id="startSummary"></div></div>
+  <div class="card">
+    <h2>Favourite albums</h2>
+    <p class="muted" style="margin-top:0">Albums you already love. They shape your picks.</p>
+    <div class="search"><input type="search" id="favSearch" placeholder="Search the catalogue: artist or album" autocomplete="off" aria-label="Search the catalogue"><div id="favResults"></div></div>
+    <details class="ex"><summary>Not in the catalogue? Add it by hand</summary>
+      <form id="favForm" style="margin-top:10px" class="stack">
+        <div class="grid2"><input class="field" id="favArtist" placeholder="Artist" required aria-label="Artist"><input class="field" id="favAlbum" placeholder="Album" required aria-label="Album"></div>
+        <div><button type="submit" class="btn small">Add favourite</button></div>
+      </form>
+    </details>
+    <div id="favList" style="margin-top:12px"></div>
+  </div>
+  <div class="card"><h2>Your taste profile</h2><div id="profile" class="bars"></div><p class="muted" id="profileNote"></p></div>
+  <div class="card">
+    <h2>Never suggested</h2>
+    <p class="hint" style="margin-top:0">Artists you like</p><div id="artists"></div>
+    <p class="hint">Not for me</p><div id="avoidList"></div>
+    <p class="hint">Albums you've heard</p><div id="heardList"></div>
+    <p class="hint" id="regularNote"></p>
+  </div>
+  <div class="card"><h2>Know them, haven't explored</h2><p class="hint" style="margin-top:0">These can still be suggested, as a good place to start.</p><div id="awareList"></div></div>
+</section>
+
+<section id="tab-settings" class="section hidden">
+  <div class="between" style="margin-bottom:12px"><h2 style="margin:0;font-size:18px">Settings</h2><button type="button" class="btn ghost small" id="settingsBack">Done</button></div>
+  <div class="card">
+    <h2>Listening</h2>
+    <label class="hint" for="service">Open albums in</label>
+    <select id="service"><option value="spotify">Spotify</option><option value="apple">Apple Music</option></select>
+    <p class="hint">Albums with a verified link open directly. Others open a search, clearly labelled.</p>
+  </div>
+  <div class="card">
+    <h2>Import from Spotify (for enthusiasts)</h2>
+    <p class="muted" style="margin-top:0">Saved playlists and library files are a <b>taste hint</b> only. Your full listening history is real evidence: artists you play regularly won't be suggested.</p>
+    <div class="drop" id="drop">
+      <p style="margin-top:0">Drop files here, or</p>
+      <input type="file" id="file" accept=".csv,.json,.zip,text/csv,application/json,application/zip" multiple>
+      <p class="muted">Exportify playlist CSVs, or the ZIP or JSON files from Spotify's "Download your data". Read on this device, never uploaded.</p>
+      <button type="button" class="btn ghost small" id="demo">Try with sample data</button>
+    </div>
+    <details class="ex">
+      <summary>Export a playlist with Exportify (2 minutes)</summary>
+      <ol>
+        <li>Go to <b>exportify.app</b> in any browser, on a computer or your phone, and log in with Spotify.</li>
+        <li>Tap <b>Export</b> next to a playlist. <b>Liked Songs</b> is usually the best one to use.</li>
+        <li>The CSV saves to your <b>Downloads</b> (on iPhone, the <b>Files</b> app → Downloads).</li>
+        <li>Come back here, tap <b>Choose files</b> and pick it. You can load several playlists at once.</li>
+      </ol>
+    </details>
+    <details class="ex">
+      <summary>Use your full Spotify listening history (most accurate, slower)</summary>
+      <ol>
+        <li>In a browser (not the Spotify app), sign in at <b>spotify.com</b> and open <b>Account → Privacy settings</b>.</li>
+        <li>Under <b>Download your data</b>, tick <b>Extended streaming history</b> and request it. Confirm the email Spotify sends you.</li>
+        <li>Spotify emails a download link when it's ready. Spotify says this can take up to <b>30 days</b>; the basic account data usually arrives sooner.</li>
+        <li>Download the ZIP. On a phone it lands in Downloads or the Files app. <b>No need to unzip it</b>.</li>
+        <li>Tap <b>Choose files</b> above and pick the ZIP. Only artist, album and play time are used; everything stays on this device.</li>
+      </ol>
+    </details>
+    <div id="sources" style="margin-top:12px"></div>
+  </div>
+  <div class="card">
+    <h2>Matches</h2>
+    <select id="adventure" aria-label="How closely picks match your taste">
+      <option value="comfortable">Tight: stay close to my main genres</option>
+      <option value="balanced">Balanced</option>
+      <option value="adventurous">Loose: spread across everything I like</option>
+    </select>
+  </div>
+  <details class="card ex-card">
+    <summary><h2 style="display:inline">Progress</h2></summary>
+    <p class="muted" id="progStats"></p>
+    <h2 style="margin-top:14px">Levels</h2><div class="levels" id="levels"></div>
+    <h2 style="margin-top:18px">Badges</h2><div id="badges"></div>
+  </details>
+  <div class="card" id="installCard"><h2>Install the app</h2><div id="installBody"></div></div>
+  <div class="card">
+    <h2>Album catalogue</h2>
+    <p id="catInfo" class="muted"></p>
+    <div class="row">
+      <label class="btn small">Load catalogue CSV<input type="file" id="catFile" accept=".csv,text/csv" class="hidden"></label>
+      <button type="button" class="btn ghost small" id="catReset">Use built-in catalogue</button>
+    </div>
+    <p class="muted">Columns: Artist, Album, Genres, Year. Optional: Spotify URL, Apple Music URL, Runtime (minutes).</p>
+  </div>
+  <div class="card">
+    <h2>Backup</h2>
+    <p class="muted" style="margin-top:0">Your data lives on this device only. Download a backup now and then.</p>
+    <div class="row">
+      <button type="button" class="btn small" id="exportBtn">Download backup</button>
+      <label class="btn ghost small">Restore backup<input type="file" id="importBackup" accept=".json,application/json" class="hidden"></label>
+    </div>
+  </div>
+  <div class="card">
+    <h2>Testing</h2>
+    <label class="hint" for="flowTest">Onboarding for new users</label>
+    <select id="flowTest"><option value="quick">Quick start (3 favourites or 2 genres)</option><option value="quiz">Full quiz (11 sliders + about 20 artists)</option></select>
+    <p class="hint" id="ttfa"></p>
+    <div class="row">
+      <button type="button" class="btn ghost small" id="rerunStart">Run onboarding again</button>
+      <button type="button" class="btn ghost small" id="skipWeek">Jump ahead one week</button>
+      <button type="button" class="btn ghost small" id="resetWeek">Back to real date</button>
+      <button type="button" class="btn ghost small" id="wipe">Delete all data</button>
+    </div>
+    <p class="muted" id="weekInfo"></p>
+  </div>
+</section>
+</main>
+</div>
+
+<div id="start" class="overlay hidden" role="dialog" aria-modal="true" aria-labelledby="startTitle"></div>
+<div id="quiz" class="overlay hidden" role="dialog" aria-modal="true" aria-labelledby="quizTitle"></div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<noscript><p style="padding:20px">This app needs JavaScript.</p></noscript>
+</body>
+</html>
